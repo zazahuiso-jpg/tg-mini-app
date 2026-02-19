@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Telegram Account Manager</title>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <style>
+        /* Здесь будут стили (они уже есть в коде) */
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>📱 Управление аккаунтами</h1>
+        
+        <div id="error-message" class="error" style="display: none;"></div>
+        <div id="success-message" class="success" style="display: none;"></div>
+        
+        <button class="btn refresh-btn" onclick="loadAccounts()">🔄 Обновить список</button>
+        
+        <div class="stats" id="stats">
+            <h2>📊 Статистика</h2>
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-value" id="total-accounts">0</div>
+                    <div class="stat-label">Всего аккаунтов</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value" id="active-spam">0</div>
+                    <div class="stat-label">Активных рассылок</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value" id="total-sent">0</div>
+                    <div class="stat-label">Отправлено</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-value" id="blocked">0</div>
+                    <div class="stat-label">В блоке</div>
+                </div>
+            </div>
+        </div>
+        
+        <div id="accounts-list" class="accounts-list">
+            <div class="loading">Загрузка аккаунтов...</div>
+        </div>
+        
+        <div class="sponsor-link">
+            <a href="SPONSOR_LINK" target="_blank">🤝 Наш спонсор</a>
+        </div>
+    </div>
+    
+    <script>
+        // JavaScript код (уже есть в коде)
+        let tg = window.Telegram.WebApp;
+        tg.expand();
+        tg.ready();
+        
+        // ... остальной код
+    </script>
+</body>
+</html>
